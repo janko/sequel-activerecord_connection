@@ -34,9 +34,11 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        ruby: ["ruby-3.0", "ruby-3.1", "ruby-3.2", "ruby-3.3", "ruby-3.4", "ruby-4.0", "jruby-9.4"]
+        ruby: ["ruby-3.0", "ruby-3.1", "ruby-3.2", "ruby-3.3", "ruby-3.4", "ruby-4.0", "ruby-4.1", "jruby-9.4"]
         activerecord: ["5.2", "6.0", "6.1", "7.0", "7.1", "7.2", "8.0", "8.1"]
         exclude:
+          - ruby: "ruby-4.1"
+            activerecord: "5.2"
           - ruby: "ruby-4.0"
             activerecord: "5.2"
           - ruby: "ruby-3.4"
